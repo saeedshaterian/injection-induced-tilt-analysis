@@ -1,0 +1,45 @@
+
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw datasets
+/data/
+*.mseed
+*.miniseed
+*.zip
+*.rar
+*.7z
+
+# Generated research outputs pending publication review
+/analysis/
+/figures/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Temporary migration utility
+/migrate_project_paths.py
+
+# Backups and logs
+*.bak
+*.log
+*_backup*/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

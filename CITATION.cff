@@ -1,0 +1,19 @@
+
+cff-version: 1.2.0
+message: "If you use this research software, please cite it."
+title: "Hydro-mechanical Response and Injection-Induced Tilt Analysis at Äspö Hard Rock Laboratory"
+type: software
+authors:
+  - family-names: "Shaterian Bidgoli"
+    given-names: "Saeed"
+version: "0.1.0"
+keywords:
+  - geomechanics
+  - rock mechanics
+  - hydraulic fracturing
+  - injection-induced tilt
+  - geothermal reservoirs
+  - time-series analysis
+  - scientific computing
+  - data quality assurance
+  - cross-validation
